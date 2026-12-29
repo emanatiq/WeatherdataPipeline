@@ -1,5 +1,4 @@
-![ML Model CI](https://github.com/emanatiq/Weather-Data-Pipeline/actions/workflows/pipeline.yml/badge.svg)
-
+[![Weather Data Pipeline](https://github.com/emanatiq/WeatherdataPipeline/actions/workflows/pipeline.yml/badge.svg)](https://github.com/emanatiq/WeatherdataPipeline/actions/workflows/pipeline.yml)
 
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://[weatherdatapipeline.streamlit.app/])
