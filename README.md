@@ -1,8 +1,8 @@
-![ML Model CI](https://github.com/ejiroosoro/Weather-Data-Pipeline/actions/workflows/pipeline.yml/badge.svg)
+![ML Model CI](https://github.com/emanatiq/Weather-Data-Pipeline/actions/workflows/pipeline.yml/badge.svg)
 
 
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ejiro-osoro---weather-data-pipeline.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://[weatherdatapipeline.streamlit.app/])
 
 
 # 🌤️ Weather Data Pipeline
@@ -15,7 +15,7 @@ A data engineering portfolio project that fetches 48 hours of real weather data 
 
 ## 🚀 Live Dashboard
 
-👉 **[View Live Dashboard](https://your-username-weather-pipeline.streamlit.app)**
+👉 **[View Live Dashboard](https://weatherdatapipeline.streamlit.app)**
 *(Deploy on [Streamlit Community Cloud](https://streamlit.io/cloud) for free)*
 
 ---
@@ -62,7 +62,7 @@ weather-data-pipeline/
 
 ```bash
 # 1. Clone & install
-git clone https://github.com/YOUR_USERNAME/weather-data-pipeline.git
+git clone https://github.com/emanatiq/weatherdataPipeline.git
 cd weather-data-pipeline
 pip install -r requirements.txt
 
