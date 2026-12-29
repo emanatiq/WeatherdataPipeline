@@ -1,6 +1,8 @@
 
 name: Weather Data Pipeline
 
+permissions:
+  contents: write
 on:
   push:
     branches:
